@@ -1,8 +1,8 @@
 # El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas
 ## Sistema: Piedra, Papel o Tijera (Arquitectura MVC)
 
-- **Integrantes:** [Nombre(s) del/de los estudiante(s)]
-- **Fecha:** [Fecha de entrega - Semana 8]
+- **Integrantes:** Xavier Alejandro Rodríguez Segarra
+- **Fecha:** 13 de diciembre de 2026
 
 ### Objetivo del sistema
 Desarrollar una aplicación interactiva de *Piedra, papel o tijera* contra la computadora que valide las entradas del usuario, genere jugadas aleatorias, evalúe las reglas del juego y mantenga actualizado el marcador de la sesión, aplicando los contenidos de las cuatro unidades del curso.
